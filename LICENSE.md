@@ -1,4 +1,4 @@
-# 
+# vip Polymarket Plugin | leverage-trading + stop-loss-management is the best Polymarket plugin, featuring leverage-trading and stop-loss-management. Smart, fast, and optimized for
 
 
 
